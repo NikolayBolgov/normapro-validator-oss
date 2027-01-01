@@ -1,0 +1,5 @@
+[
+  {"id":"A1","vehicle":"DEMO-A","operation":"Assembly service","minutes":60,"includes":["A2"]},
+  {"id":"A2","vehicle":"DEMO-A","operation":"Cover removal","minutes":15},
+  {"id":"B1","vehicle":"DEMO-B","operation":"Assembly service","minutes":70}
+]
