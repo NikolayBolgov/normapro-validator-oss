@@ -1,0 +1,5 @@
+id,vehicle,operation,minutes,includes
+A1,DEMO-A,Assembly service,10,A2
+A2,DEMO-A,Cover removal,15,A1
+A3,DEMO-A,Assembly service,45,
+A4,DEMO-B,Test operation,-1,UNKNOWN
